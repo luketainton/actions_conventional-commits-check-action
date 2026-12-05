@@ -9,6 +9,6 @@ on:
 
 jobs:
   validate_pr_title:
-    uses: https://git.tainton.uk/actions/gha-workflows/.gitea/workflows/conventional-commit.yml@main
+    uses: https://git.tainton.uk/actions/actions-workflows/.gitea/workflows/conventional-commit.yml@main
     with:
       commit_message: ${{ gitea.event.pull_request.title }}
